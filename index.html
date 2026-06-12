@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Basha Bridge — ಭಾಷಾ ಸೇತುವೆ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;600&family=Noto+Sans+Kannada:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Syne:wght@400;700;800&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-logo">
+      <span class="logo-icon">🌉</span>
+      <div class="logo-text">
+        <span class="logo-en">Basha Bridge</span>
+        <span class="logo-kn">ಭಾಷಾ ಸೇತುವೆ — भाषा सेतु</span>
+      </div>
+    </div>
+    <div class="connection-status" id="connectionStatus">
+      <span class="dot"></span>
+      <span class="status-label">Connecting…</span>
+    </div>
+  </header>
+
+  <div class="call-banner">
+    <div class="call-duration" id="callDuration">00:00</div>
+    <div class="call-label">Live Translation Active</div>
+    <div class="call-pulse">
+      <div class="pulse-ring"></div>
+      <div class="pulse-ring delay-1"></div>
+      <div class="pulse-ring delay-2"></div>
+    </div>
+  </div>
+
+  <main class="call-container">
+
+    <!-- Person 1 -->
+    <section class="person-panel person1" id="panel1">
+      <div class="panel-header">
+        <div class="avatar" id="avatar1"><span>P1</span><div class="avatar-ring"></div></div>
+        <div class="person-info">
+          <h2 class="person-name">Person 1</h2>
+          <div class="lang-selector-wrap">
+            <span class="lang-selector-label">Language:</span>
+            <select class="lang-select" id="langSelect1">
+              <option value="">Loading…</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="messages-area" id="messages1">
+        <div class="empty-state">
+          <span class="empty-icon">🎙️</span>
+          <p>Select your language and start speaking</p>
+        </div>
+      </div>
+      <div class="input-area">
+        <div class="input-wrapper">
+          <textarea id="input1" class="msg-input" placeholder="Type your message…" rows="2"></textarea>
+          <div class="input-actions">
+            <button class="mic-btn" id="mic1" title="Voice input">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                <line x1="12" y1="19" x2="12" y2="23"/>
+                <line x1="8" y1="23" x2="16" y2="23"/>
+              </svg>
+            </button>
+            <button class="send-btn" id="send1">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bridge -->
+    <div class="bridge-divider">
+      <div class="bridge-line"></div>
+      <div class="bridge-icon">
+        <div class="bridge-arrows"><span class="arrow-left">←</span><span class="bridge-center-icon">🌉</span><span class="arrow-right">→</span></div>
+        <span class="bridge-label">AI Bridge</span>
+      </div>
+      <div class="bridge-line"></div>
+    </div>
+
+    <!-- Person 2 -->
+    <section class="person-panel person2" id="panel2">
+      <div class="panel-header">
+        <div class="avatar" id="avatar2"><span>P2</span><div class="avatar-ring"></div></div>
+        <div class="person-info">
+          <h2 class="person-name">Person 2</h2>
+          <div class="lang-selector-wrap">
+            <span class="lang-selector-label">Language:</span>
+            <select class="lang-select" id="langSelect2">
+              <option value="">Loading…</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="messages-area" id="messages2">
+        <div class="empty-state">
+          <span class="empty-icon">🎙️</span>
+          <p>Select your language and start speaking</p>
+        </div>
+      </div>
+      <div class="input-area">
+        <div class="input-wrapper">
+          <textarea id="input2" class="msg-input" placeholder="Type your message…" rows="2"></textarea>
+          <div class="input-actions">
+            <button class="mic-btn" id="mic2" title="Voice input">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                <line x1="12" y1="19" x2="12" y2="23"/>
+                <line x1="8" y1="23" x2="16" y2="23"/>
+              </svg>
+            </button>
+            <button class="send-btn" id="send2">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
